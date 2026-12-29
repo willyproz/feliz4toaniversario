@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carta para mi Futura Esposa</title>
+<meta name="claude:search" content="Carta de amor web para el día de la boda civil y el cuarto aniversario de una pareja. Se toca un sobre de papel kraft con sello de lacre y se abre una carta con cuatro recuerdos ilustrados, promesas y un cierre con pétalos. Tonos rubor, vino y dorado sobre un paisaje de laguna congelada. También: carta romántica, dedicatoria, love letter.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap">
+<style>
+/* Una sola paleta: rubor, vino, dorado y papel kraft */
+:root{--rubor:#f4d5d2;--rubor2:#e9b9b8;--vino:#561c31;--oro:#a87625;--papel:#fffafa;--kraft:#c99b6d;--script:"Pinyon Script","Snell Roundhand",cursive}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color-scheme:light;background:var(--rubor);color:var(--vino);font:18px/1.7 Lora,Georgia,serif;overflow-x:clip}
+p{margin:0 0 1.1em}
+h1,h2{font-family:var(--script);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--vino);outline-offset:5px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#portada{position:relative;height:100%;min-height:600px;overflow:hidden;display:grid;place-items:center;transition:opacity .8s}
+#portada.ido{opacity:0}
+#portada>svg{position:absolute;inset:0;width:100%;height:100%}
+.centro{position:relative;text-align:center;padding:16px;width:min(100%,460px)}
+.centro h1{font-size:clamp(46px,12vw,64px);margin-bottom:26px}
+#sobre{position:relative;display:block;width:min(84vw,390px);aspect-ratio:3/2;margin:auto;padding:0;border:0;background:none;perspective:900px;filter:drop-shadow(0 16px 14px #561c3155)}
+#sobre>*{position:absolute;display:block}
+.fondo{inset:0;background:#a97c50;border-radius:8px}
+.hoja{z-index:1;left:6%;right:6%;top:7%;height:86%;background:var(--papel);border-radius:4px;transition:transform 1s .55s;font:400 34px/1 var(--script);padding-top:22px}
+.frente{z-index:2;inset:0;width:100%;height:100%}
+.solapa{left:0;top:0;width:100%;height:62%;transform-origin:top;transition:transform .7s;z-index:3}
+.sello{left:50%;top:58%;width:74px;height:74px;margin:-37px;z-index:4;transition:opacity .25s,transform .25s}
+.abierto .sello{opacity:0;transform:scale(1.3)}
+.abierto .solapa{transform:rotateX(180deg);z-index:0}
+.abierto .hoja{transform:translateY(-52%)}
+.centro p{display:inline-block;margin:28px 0 0;font-weight:500;background:var(--papel);border-radius:99px;padding:8px 22px}
+.centro h1,.centro p{transition:opacity .4s}
+.centro:has(.abierto) :is(h1,p){opacity:0}
+</style>
+<section id="portada">
+<svg viewBox="0 0 800 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="cielo" x2="0" y2="1"><stop stop-color="#f7dedb"/><stop offset="1" stop-color="#f3bfb5"/></linearGradient>
+<linearGradient id="hielo" x2="0" y2="1"><stop stop-color="#f6dcdc"/><stop offset="1" stop-color="#b9cdd6"/></linearGradient>
+</defs>
+<path fill="url(#cielo)" d="M0 0h800v620H0z"/>
+<circle cx="590" cy="430" r="62" fill="#fff3e4"/>
+<path fill="#dba9b1" d="M0 520 110 400l70 60 120-150 90 130 70-60 110 110 90-80 140 130v110H0z"/>
+<path fill="#fff5f3" d="m300 310-62 78 34-10 22 24 26-26 34 12zM110 400l-40 44 30-6 18 14 24-24z"/>
+<path fill="#b47588" d="M0 580 90 480l110 90 130-110 120 120 130-90 100 80 120-70v140H0z"/>
+<path fill="#fbe4e1" d="m330 460-44 37 30-4 18 16 30-14zM580 490l-40 28 28-2 18 12 22-14z"/>
+<path fill="#7a3a52" d="M0 640V590q50-24 110 4t120-6 130 14 140-10 130 6 170-20v62z"/>
+<path fill="url(#hielo)" d="M0 628h800v272H0z"/>
+<g fill="none" stroke="#fff" stroke-width="2" opacity=".75"><path d="m0 700 130 26 90-30 120 44 160-30 130 34 170-40M220 696l-40 120 90 84M500 710l40 90-60 100M340 740l-20 160M630 744l60 156"/></g>
+<path fill="#fff" opacity=".45" d="m540 628 100 0 50 272H470z"/>
+</svg>
+<div class="centro">
+<h1>Para usted, Cathy</h1>
+<button id="sobre" aria-label="Abrir la carta">
+<span class="fondo"></span>
+<span class="hoja">Mi querida Cathy</span>
+<svg class="frente" viewBox="0 0 300 200" aria-hidden="true"><path fill="#bd8e60" d="M0 8v184q0 8 8 8h284q8 0 8-8V8L150 124z"/><path fill="var(--kraft)" d="M3 198 134 100q16-12 32 0l131 98q-3 2-6 2H9q-3 0-6-2z"/><path fill="none" stroke="#e2bb92" stroke-width="1.5" d="M3 198 134 100q16-12 32 0l131 98"/></svg>
+<svg class="solapa" viewBox="0 0 300 124" preserveAspectRatio="none" aria-hidden="true"><path fill="#d6aa7d" d="M8 0h284q8 0 8 8L164 116q-14 11-28 0L0 8q0-8 8-8z"/><path fill="none" stroke="#a97c50" d="m0 8 136 108q14 11 28 0L300 8"/></svg>
+<svg class="sello" viewBox="0 0 80 80" aria-hidden="true"><path fill="#7d2643" d="M40 3c9-3 13 5 20 7s14 5 14 14 5 13 2 21-6 10-8 18-12 8-19 12-14 1-21-1-13-4-17-11S4 50 3 41s4-13 7-20 9-9 16-12 7-5 14-6z"/><circle cx="40" cy="40" r="26" fill="#93314f" stroke="#5f1a32" stroke-width="2"/><text x="40" y="49" text-anchor="middle" font-family="Pinyon Script,cursive" font-size="27" fill="#f8d9ce">C&amp;W</text></svg>
+</button>
+<p>Toque el sobre para abrirlo</p>
+</div>
+</section>
+
+<style>
+#carta{animation:entra 1s both}
+@keyframes entra{from{opacity:0;transform:translateY(24px)}}
+.hojas{background:var(--papel);width:min(100% - 24px,760px);margin:clamp(12px,4vw,48px) auto;padding:clamp(34px,8vw,80px) clamp(22px,8vw,84px);box-shadow:0 14px 34px #561c3126;position:relative}
+.hojas::before{content:"";position:absolute;inset:10px;border:1px solid #d9b273;pointer-events:none}
+.fecha{text-align:right;font-style:italic;color:var(--oro);filter:brightness(.8)}
+.hojas h1{font-size:clamp(44px,11vw,60px);margin:.3em 0 .5em}
+.hojas h2{font-size:clamp(36px,8vw,46px);margin:1.1em 0 .5em}
+.rec{list-style:none;margin:28px 0 36px;padding:0;display:grid;gap:34px}
+.rec li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:24px;align-items:center}
+.rec li:nth-child(even) svg{order:2}
+.rec li:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,190px)}
+.rec svg{width:100%;display:block;border-radius:95px 95px 6px 6px}
+.rec b{display:block;font-weight:500;font-size:20px;line-height:1.3;margin-bottom:6px}
+.rec p{margin:0}
+@media(max-width:540px){.rec li,.rec li:nth-child(even){grid-template-columns:minmax(0,1fr);gap:14px}.rec li:nth-child(even) svg{order:0}.rec svg{width:210px;margin:auto}}
+.prom{margin:0 0 1.2em;padding:0;list-style:none}
+.prom li{padding:14px 0;border-top:1px solid #ead0c6}
+.prom li:last-child{border-bottom:1px solid #ead0c6}
+.firma{font:400 clamp(46px,12vw,62px)/1.1 var(--script);margin:.1em 0 0}
+</style>
+<main id="carta" hidden>
+<article class="hojas">
+<p class="fecha">Guayaquil, 29 de diciembre de 2026</p>
+<h1 tabindex="-1" id="saludo" style="outline:0">Mi querida Futura Esposa:</h1>
+<p>Hoy hace 4 años empezó esta aventura donde empezamos a experimentar lo que es el amor bonito, y hoy también elegimos nuestro día para dar el 1er si y es en día en que nos casamos civilmente.</p>
+<p>Quise escribirle porque hoy habrá firmas, fotos y abrazos, y no quiero que entre tanta emoción se me quede sin decir lo más importante: gracias. Gracias por elegirme, por su paciencia y por hacer que mi vida se sienta como un hogar desde que usted está en ella.</p>
+
+<h2>Lo que hemos vivido</h2>
+<ul class="rec">
+<li>
+<svg viewBox="0 0 190 210" role="img" aria-label="Parque de diversiones al pie de una montaña"><path fill="#f3bfb5" d="M0 0h190v210H0z"/><path fill="#b47588" d="m0 150 70-80 40 44 30-28 50 60v64H0z"/><path fill="#fff5f3" d="m70 70-20 23 12-3 9 9 9-10 8 2z"/><path fill="#7a3a52" d="M0 168q90-24 190 0v42H0z"/><g fill="none" stroke="#fff3e4" stroke-width="3"><circle cx="120" cy="112" r="44"/><path d="M120 68v88M76 112h88M89 81l62 62M151 81l-62 62M120 112l-24 76M120 112l24 76"/></g><g fill="#a87625"><circle cx="120" cy="68" r="7"/><circle cx="120" cy="156" r="7"/><circle cx="76" cy="112" r="7"/><circle cx="164" cy="112" r="7"/><circle cx="89" cy="81" r="7"/><circle cx="151" cy="143" r="7"/><circle cx="151" cy="81" r="7"/><circle cx="89" cy="143" r="7"/></g></svg>
+<div><b>Vulqano Park, Quito</b><p>Ahí comenzó todo. Quien diria que todo empezaria por un mensajito de vamonos de viaje jejej Yo no sabía que ese día estaba empezando la historia más bonita de mi vida.</p></div>
+</li>
+<li>
+<svg viewBox="0 0 190 210" role="img" aria-label="Palmera en una playa al atardecer"><path fill="#f9d9c4" d="M0 0h190v210H0z"/><circle cx="66" cy="104" r="28" fill="#fff3e4"/><path fill="#6fa9b5" d="M0 116h190v50H0z"/><path fill="#a5ced2" d="M0 142q48-10 95 0t95 0v30H0z"/><path fill="#ecc9a0" d="M0 166q100-20 190 0v44H0z"/><path fill="none" stroke="#7a3a52" stroke-width="8" stroke-linecap="round" d="M144 182q-4-60-18-104"/><path fill="#561c31" d="M126 78q-34-24-58 4 32-8 58-4zM126 78q-26 2-38 34 18-22 38-34zM126 78q6-34 42-30-28 10-42 30zM126 78q34-10 50 20-24-16-50-20zM126 78q18 12 18 40-6-24-18-40zM126 78q-14-28-38-30 26 8 38 30z"/></svg>
+<div><b>República Dominicana</b><p>Nuestro primer viaje fuera del país, decidimos viajar con uno de mis mejores amigos. Pero la parte más increible del viaje fue estar con usted a mi lado.</p></div>
+</li>
+<li>
+<svg viewBox="0 0 190 210" role="img" aria-label="Velero en un mar de varios tonos de azul"><path fill="#f7dedb" d="M0 0h190v210H0z"/><path fill="#fff" d="M18 60q8-16 24-8 12-14 24 2 14-2 14 10H18z"/><path fill="#3f7f98" d="M0 108h190v102H0z"/><path fill="#5fa3b3" d="M0 130q48-8 95 0t95 0v80H0z"/><path fill="#8cc6c9" d="M0 154q48-10 95 0t95 0v56H0z"/><path fill="#bfe2dc" d="M0 178q48-10 95 0t95 0v32H0z"/><path fill="#fffafa" d="M100 46v72H54z"/><path fill="#e9b9b8" d="M106 58v60h34z"/><path fill="#561c31" d="M48 124h100q-8 20-22 20H70q-14 0-22-20z"/></svg>
+<div><b>San Andrés</b><p>El primer viaje solo de los dos solitos como adultos independientes. Allí confirmé que con usted no me hace falta nada más.</p></div>
+</li>
+<li>
+<svg viewBox="0 0 190 210" role="img" aria-label="Él arrodillado frente a ella sobre una laguna congelada"><path fill="#f3bfb5" d="M0 0h190v210H0z"/><path fill="#dba9b1" d="m0 110 50-66 34 40 40-54 66 80v30H0z"/><path fill="#fff5f3" d="m124 30-22 30 13-4 9 10 10-10 10 0zM50 44 34 65l10-2 7 7 13-10z"/><path fill="#7a3a52" d="M0 132v-14q50-14 95 0t95-4v20z"/><path fill="#c3d5dc" d="M0 130h190v80H0z"/><path fill="none" stroke="#fff" stroke-width="2" d="m0 156 60 12 50-18 80 20M60 168l-16 42M110 150l24 60"/><path fill="#fffafa" d="M116 128q8-6 16 0l9 50h-34z"/><path fill="#4a2418" d="M115 116a9 11 0 0 1 18 0v16h-5l-13-6z"/><circle cx="122" cy="117" r="7" fill="#e0ab8c"/><path fill="#561c31" d="M64 142q8-6 15 1l4 20 13 3v12h-7v-5l-15-1-4 6H54v-6h9z"/><circle cx="73" cy="131" r="8" fill="#d79f7f"/><path fill="#2e1520" d="M65 131q-1-11 9-10 7 0 7 6-9-1-11 5z"/><path stroke="#561c31" stroke-width="5" stroke-linecap="round" d="m78 146 18 0"/><circle cx="101" cy="144" r="4" fill="none" stroke="#a87625" stroke-width="2.5"/></svg>
+<div><b>Laguna Esmeralda, Ushuaia</b><p>La laguna estaba congelada y mi corazón, todo lo contrario. Le pedí que se casara conmigo, y su respuesta es la razón por la que hoy estamos aquí. (Bueno estaremos en el registro civil jeje mañana la espero :)</p></div>
+</li>
+</ul>
+
+<h2>Lo que le prometo</h2>
+<p>En el Registro Civil firmaremos un papel. Aquí le dejo por escrito lo que mi firma quiere decir:</p>
+<ul class="prom">
+<li>Cuidarla y respetarla todos los días, también en los difíciles.</li>
+<li>Escucharla antes de querer tener la razón.</li>
+<li>Celebrar sus logros con el mismo orgullo con que hoy la miro.</li>
+<li>Construir con usted un hogar donde siempre quiera volver.</li>
+<li>Seguir conquistándola, aunque ya sea mi esposa.</li>
+<li>Pd: Si un plan falla y no se da como esperamos seguir intentandolo por más que nos duela que no salga como quiero :(.</li>
+</ul>
+<p>Hoy, ante la ley, empieza nuestra familia. En 2027 la estaré esperando en el altar para volver a decirle que sí, esta vez ante Dios. Y si me lo preguntaran cada día de mi vida, cada día respondería lo mismo.</p>
+<p>Feliz cuarto aniversario, mi amor. Feliz primer día casi como mi esposa estamos a 9 hr :).</p>
+<p style="margin:1.6em 0 0">Con todo mi amor, suyo siempre,</p>
+<p class="firma">William</p>
+</article>
+
+<style>
+#fin{background:var(--vino);color:#fbe4e1;text-align:center;padding:clamp(56px,10vw,96px) 20px}
+#fin h2{font-size:clamp(42px,10vw,62px);margin-bottom:26px}
+#si{background:#f4d5d2;color:var(--vino);border:0;border-radius:99px;padding:15px 34px;font-weight:500;min-height:52px}
+#fin button:focus-visible{outline-color:#fff}
+#resp{min-height:3.4em;margin:26px auto 10px;max-width:30em}
+#otra{background:none;border:0;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+.petalo{position:fixed;top:-30px;width:16px;height:20px;border-radius:80% 0 70% 40%;pointer-events:none;z-index:9;animation:cae linear forwards}
+@keyframes cae{to{transform:translate(var(--x),108vh) rotate(var(--r))}}
+</style>
+<section id="fin">
+<h2>¿Lista para ser mi esposa?</h2>
+<button id="si">Sí, para siempre</button>
+<p id="resp" aria-live="polite"></p>
+<button id="otra">Volver a leer la carta</button>
+</section>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i),quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const petalos=n=>{
+  if(quieto)return;
+  for(let i=0;i<n;i++){
+    const p=document.createElement('i');p.className='petalo';
+    p.style.cssText=`left:${Math.random()*100}%;background:${['#e9a3a8','#f7c9c8','#d9b273','#c9677d'][i%4]};--x:${Math.random()*160-80}px;--r:${Math.random()*900-450}deg;animation-duration:${4+Math.random()*4}s;animation-delay:${Math.random()*1.8}s`;
+    p.onanimationend=()=>p.remove();document.body.append(p);
+  }
+};
+let abierta=false;
+$('sobre').onclick=()=>{
+  if(abierta)return;abierta=true;
+  $('sobre').classList.add('abierto');
+  setTimeout(()=>$('portada').classList.add('ido'),quieto?0:1900);
+  setTimeout(()=>{$('portada').hidden=true;$('carta').hidden=false;scrollTo(0,0);$('saludo').focus({preventScroll:true});petalos(18)},quieto?50:2600);
+};
+$('si').onclick=()=>{$('resp').textContent='Entonces vamos, mi amor. Nos espera toda una vida. La amo.';petalos(60)};
+$('otra').onclick=()=>scrollTo({top:0,behavior:quieto?'auto':'smooth'});
+}
+</script>
+</body>
+</html>
